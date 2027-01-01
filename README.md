@@ -6,15 +6,15 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-A full-stack diagnostic-viewer app around a ResNet-18 + Grad-CAM model that
-classifies brain MRI scans into four Alzheimer's stages — and shows *why*,
-via an interactive heatmap slider, instead of returning a black-box label.
+A full-stack research demo around a ResNet-18 + Grad-CAM model that
+predicts one of four MRI dataset labels and visualizes class-score attribution
+via an interactive heatmap slider. It is not a clinical diagnostic tool.
 
 Built on top of the original ML research in
 [Explainable-Alzheimers-Detection](https://github.com/manbhavsingh/Explainable-Alzheimers-Detection)
 (90% test accuracy ResNet-18 classifier with Grad-CAM interpretability),
-wrapped in a FastAPI backend and React frontend so it's usable as a real
-tool instead of a notebook.
+wrapped in a FastAPI backend and React frontend for reproducible,
+interactive exploration outside the notebook.
 
 ## Demo
 
